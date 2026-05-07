@@ -1,0 +1,30 @@
+<<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciador de Clientes - Mercado Livre</title>
+    <!-- Nome padronizado conforme feedback do tutor -->
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <img src="img/Logo Mercado Livre.jpg" alt="Logo Mercado Livre" class="logo">
+        <h1>Gerenciador de Clientes</h1>
+        
+        <form id="formularioCadastro">
+            <input type="text" id="nome" required placeholder="Nome do cliente">
+            <input type="email" id="email" required placeholder="E-mail">
+            <button type="submit" class="btn-cadastrar">Cadastrar Cliente</button>
+            <div id="mensagem" class="mensagem"></div>
+        </form>
+
+        <div class="lista-container">
+            <h2>Clientes Cadastrados</h2>
+            <div id="listaClientes" class="lista-clientes">
+                <!-- O JS preencherá aqui[cite: 16] -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
